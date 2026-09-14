@@ -46,7 +46,7 @@ function App() {
 
   return (
     <div style={s.container}>
-      <h1 style={s.heading}>Notes</h1>
+      <h1 style={s.heading}>My Notes</h1>
       <form onSubmit={handleCreate} style={s.form}>
         <input type="text" placeholder="Title" value={title} onChange={e => setTitle(e.target.value)} style={s.input} />
         <textarea placeholder="Content (optional)" value={content} onChange={e => setContent(e.target.value)} style={s.textarea} />
